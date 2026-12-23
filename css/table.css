@@ -1,0 +1,58 @@
+/* table.css - Style moderne pour les tableaux de règles JDR avec fond transparent */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.2rem 0;
+    background-color: transparent; /* Fond transparent pour le tableau principal */
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    font-size: 0.95rem;
+    color: #000000; /* Texte en noir par défaut */
+}
+
+table tr {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1); /* Bordure subtile foncée pour la transparence */
+}
+
+table tr:last-child {
+    border-bottom: none;
+}
+
+table td {
+    padding: 0.75rem 1rem;
+    vertical-align: middle;
+    color: #000000; /* Texte bien noir dans toutes les cellules */
+}
+
+/* Style spécifique pour les lignes de compétences / styles de combat (légèrement teinté mais transparent) */
+table[id^="capacité_de_classe"] {
+    background-color: rgba(255, 255, 255, 0.15); /* Fond blanc très transparent */
+    margin-bottom: 0.8rem;
+    border-left: 4px solid #423232;
+    border-radius: 4px;
+}
+
+table[id^="capacité_de_classe"] td {
+    padding: 0.6rem 0.8rem;
+    color: #000000;
+}
+
+/* Harmonisation des titres dans les tableaux */
+table h4 {
+    margin: 0;
+    color: #423232; /* Bleu prononcé pour les titres de capacités */
+    font-size: 1.1rem;
+}
+
+/* Listes imbriquées dans les tableaux (Équipement) */
+table ol {
+    margin: 0;
+    padding-left: 1.2rem;
+    color: #000000;
+}
+
+table li {
+    margin-bottom: 0.3rem;
+}

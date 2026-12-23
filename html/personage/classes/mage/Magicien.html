@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<title>JDR : Magicien</title>
+<link rel="stylesheet" href="../../../../css/global.css" />
+<link rel="stylesheet" href="../../../../css/table.css" />
+</head>
+<body>
+<div class="bg-image"></div>
+<div class="content">
+<h1><a href="../choix_mage.html">Magicien</a></h1>
+<p>Érudit émérite ayant consacré de longues années à l'étude des arcanes complexes, le magicien manipule la structure fondamentale de la réalité à l'aide de formules ésotériques consignées dans son grimoire. Sa polyvalence intellectuelle n'a d'égale que sa puissance destructrice.</p>
+
+<h3>Statistiques</h3>
+<table>
+    <tr>
+        <td><strong>Force :</strong></td>
+        <td>8</td>
+    </tr>
+    <tr>
+        <td><strong>Dextérité :</strong></td>
+        <td>14</td>
+    </tr>
+    <tr>
+        <td><strong>Constitution :</strong></td>
+        <td>10 + 0,5 / niveau</td>
+    </tr>
+    <tr>
+        <td><strong>Intelligence :</strong></td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td><strong>Sagesse :</strong></td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td><strong>Charisme :</strong></td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td><strong>Mana :</strong></td>
+        <td>12 + 3 / niveau</td>
+    </tr>
+</table>
+
+<h3>Points de vie</h3>
+<table>
+    <tr>
+        <td><strong>Dés de vie :</strong> 1d6 par niveau de magicien</td>
+    </tr>
+    <tr>
+        <td><strong>Points de vie au niveau 1 :</strong> 6 + votre modificateur de Constitution</td>
+    </tr>
+    <tr>
+        <td><strong>Points de vie aux niveaux supérieurs :</strong> 1d6 + votre modificateur de Constitution par niveau de magicien après le premier niveau</td>
+    </tr>
+</table>
+
+<h3>Points de magie</h3>
+<table>
+    <tr>
+        <td><strong>Points de magie de base :</strong> 12 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Gain par niveau :</strong> +3 points de magie par niveau de magicien</td>
+    </tr>
+</table>
+
+<h3>Maîtrises</h3>
+<table>
+    <tr>
+        <td><strong>Armures :</strong> Aucune</td>
+    </tr>
+    <tr>
+        <td><strong>Armes :</strong> Dagues, dards, frondes, bâtons, arbalètes légères</td>
+    </tr>
+    <tr>
+        <td><strong>Outils :</strong> Aucun</td>
+    </tr>
+</table>
+
+<h3>Équipement</h3>
+<table>
+    <tr>
+        <td>Vous pouvez choisir l’une des options pour chacune des lignes de la liste ci-dessous. Cet équipement s’ajoute à celui que vous avez au départ :</td>
+    </tr>
+    <tr>
+        <td>
+            <ol>
+                <li>Un bâton ou une dague</li>
+                <li>Une sacoche à composants ou un focalisateur arcanique</li>
+                <li>Un paquetage d'universitaire ou un grimoire de sorts</li>
+            </ol>
+        </td>
+    </tr>
+</table>
+
+<h2>Capacités de classe</h2>
+<h3>Tradition arcanique</h3>
+<table>
+    <tr>
+        <td><strong>Effet :</strong> Vous choisissez une école de spécialisation (Évocation, Abjuration, Divination, etc.) qui oriente vos recherches et décuple l'efficacité de vos sorts.</td>
+    </tr>
+</table>
+
+<table id="capacite_de_classe_recuperation_arcane">
+    <tr>
+        <td><h4>Récupération arcanique</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Déclencheur :</strong> Vous prenez un moment de repos méditatif au cours de la journée.</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Vous récupérez des emplacements de sorts dépensés en puisant dans les réserves d'énergie mémorisées dans votre grimoire.</td>
+    </tr>
+</table>
+
+<table id="capacite_de_classe_maitrise_sorts">
+    <tr>
+        <td><h4>Maîtrise des sorts</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Déclencheur :</strong> Vous invoquez un sortilège mineur ou de bas niveau de votre répertoire mémorisé.</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Vous pouvez lancer certains sorts fréquents sans avoir à dépenser d'emplacement de sort.</td>
+    </tr>
+</table>
+
+<h3>Sorts</h3>
+<p><strong>À chaque niveau ajouté à un sort, ce dernier coûtera 1 point de mana supplémentaire, mais infligera plus de dégâts ou offrira un bonus plus long.</strong></p>
+<p>Vous commencez avec les sorts suivants :</p>
+
+<h4>Sorts passifs</h4>
+<table id="sort_attaque_plus">
+    <tr>
+        <td><h4>Attaque +</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Augmente les dégâts physiques infligés par la cible de <strong>+1d4</strong> (ou <strong>+2</strong>) aux jets de dégâts d'armes et d'attaques physiques. Peut aussi accorder <strong>+1</strong> au jet d'attaque.</td>
+    </tr>
+    <tr>
+        <td><strong>Durée :</strong> 3 à 5 tours ou un combat.</td>
+    </tr>
+</table>
+
+<table id="sort_affinite_plus">
+    <tr>
+        <td><h4>Affinité +</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 2</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 4 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Renforce la maîtrise arcanique de la cible, accordant <strong>+2</strong> (ou votre modificateur d'Intelligence) aux jets de lancement de sorts, à la puissance des sorts ou aux tests d'Arcanes.</td>
+    </tr>
+    <tr>
+        <td><strong>Durée :</strong> 3 à 5 tours.</td>
+    </tr>
+</table>
+
+<table id="sort_bonus_attaque_elementaire">
+    <tr>
+        <td><h4>Bonus attaque élémentaire</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 2</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 4 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Imprègne les attaques de la cible d'un élément choisi (feu, foudre, glace, vent, etc.) et ajoute <strong>+1d6</strong> de dégâts élémentaires supplémentaires à chaque attaque réussie.</td>
+    </tr>
+    <tr>
+        <td><strong>Durée :</strong> 3 tours ou les 3 prochaines attaques.</td>
+    </tr>
+</table>
+
+<table id="sort_defense_plus">
+    <tr>
+        <td><h4>Défense +</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Renforce la protection physique de la cible en augmentant sa Défense / Classe d'armure de <strong>+2</strong> ou en réduisant les dégâts physiques subis de <strong>2 points</strong> par coup.</td>
+    </tr>
+    <tr>
+        <td><strong>Durée :</strong> 3 à 5 tours.</td>
+    </tr>
+</table>
+
+<table id="sort_augmentation_vie">
+    <tr>
+        <td><h4>Augmentation de la vie</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 2</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 5 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Confère des points de vie maximum temporaires (par exemple <strong>+10 PV</strong> ou <strong>+2d6 + modificateur d'Intelligence</strong>). Ces points sont absorbés en premier lors des dégâts.</td>
+    </tr>
+    <tr>
+        <td><strong>Durée :</strong> Jusqu'à la fin du combat ou de quelques heures.</td>
+    </tr>
+</table>
+
+<table id="sort_duree_etendue_recuperation_vie">
+    <tr>
+        <td><h4>Durée étendue de la récupération de vie</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 2</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 4 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Prolonge un effet de soin progressif ou de régénération déjà actif sur la cible de <strong>+2 tours</strong> supplémentaires.</td>
+    </tr>
+    <tr>
+        <td><strong>Durée :</strong> Liée au soin ou à la régénération prolongée.</td>
+    </tr>
+</table>
+
+<table id="sort_protection_divine">
+    <tr>
+        <td><h4>Protection divine</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 3</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 7 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Entoure la cible d'une barrière sacrée qui réduit tous les dégâts subis (ex. : <strong>-3 dégâts</strong> ou demi-dégâts contre une menace) et accorde un bonus aux jets de sauvegarde contre les malédictions et altérations d'état.</td>
+    </tr>
+    <tr>
+        <td><strong>Durée :</strong> 2 à 3 tours.</td>
+    </tr>
+</table>
+
+<table id="sort_resistance_elementaire_plus">
+    <tr>
+        <td><h4>Résistance élémentaire +</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 3</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 6 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Réduit les dégâts d'un élément choisi (feu, froid, foudre, etc.) de <strong>5 points</strong> ou divise ces dégâts par deux.</td>
+    </tr>
+    <tr>
+        <td><strong>Durée :</strong> 3 à 5 tours.</td>
+    </tr>
+</table>
+
+<table id="sort_bonus_esquive">
+    <tr>
+        <td><h4>Bonus esquive</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Accorde <strong>+2</strong> ou <strong>+3</strong> aux jets d'esquive et de mobilité de la cible, la rendant plus difficile à toucher et facilitant l'évitement des zones d'effet.</td>
+    </tr>
+    <tr>
+        <td><strong>Durée :</strong> 2 à 4 tours.</td>
+    </tr>
+</table>
+
+<h4>Sorts agressifs</h4>
+<table id="sort_fleche_arcanique">
+    <tr>
+        <td><h4>Flèche arcanique</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Projette un trait d'énergie pure qui inflige <strong>1d6 + modificateur d'Intelligence</strong> de dégâts de force.</td>
+    </tr>
+    <tr>
+        <td><strong>Portée et durée :</strong> 18 m / Instantané.</td>
+    </tr>
+</table>
+
+<table id="sort_eclair_de_givre">
+    <tr>
+        <td><h4>Éclair de givre</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Lance un rayon glacé sur un ennemi : inflige <strong>1d8</strong> de dégâts de froid et réduit sa vitesse de déplacement de moitié jusqu'à la fin de son prochain tour.</td>
+    </tr>
+    <tr>
+        <td><strong>Portée et durée :</strong> 18 m / Jusqu'à la fin du prochain tour de la cible.</td>
+    </tr>
+</table>
+
+<table id="sort_vague_de_choc">
+    <tr>
+        <td><h4>Vague de choc</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Libère une onde d'énergie autour d'un point proche : inflige <strong>1d6</strong> de dégâts de force et repousse les ennemis touchés de <strong>3 m</strong> en arrière.</td>
+    </tr>
+    <tr>
+        <td><strong>Portée et durée :</strong> 9 m / Instantané.</td>
+    </tr>
+</table>
+
+<table id="sort_rayon_ardent">
+    <tr>
+        <td><h4>Rayon ardent</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Envoie une décharge de feu concentrée infligeant <strong>1d8 + modificateur d'Intelligence</strong> de dégâts de feu à une cible.</td>
+    </tr>
+    <tr>
+        <td><strong>Portée et durée :</strong> 18 m / Instantané.</td>
+    </tr>
+</table>
+
+<table id="sort_entrave_mentale">
+    <tr>
+        <td><h4>Entrave mentale</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Sature l'esprit d'un ennemi d'illusions menaçantes : inflige <strong>1d6</strong> de dégâts psychiques et impose <strong>-1</strong> à son prochain jet d'attaque ou de sauvegarde.</td>
+    </tr>
+    <tr>
+        <td><strong>Portée et durée :</strong> 15 m / Jusqu'à la fin de son prochain tour.</td>
+    </tr>
+</table>
+
+<table id="sort_bourrasque_tranchante">
+    <tr>
+        <td><h4>Bourrasque tranchante</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Déchaîne une rafale tranchante sur une cible ou une petite zone proche : inflige <strong>1d6</strong> de dégâts tranchants ou de vent.</td>
+    </tr>
+    <tr>
+        <td><strong>Portée et durée :</strong> 12 m / Instantané.</td>
+    </tr>
+</table>
+
+<table id="sort_etincelle_explosive">
+    <tr>
+        <td><h4>Étincelle explosive</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Fait jaillir une petite explosion d'énergie élémentaire (feu, foudre ou froid choisi au lancement) : inflige <strong>1d8</strong> de dégâts élémentaires dans un rayon réduit.</td>
+    </tr>
+    <tr>
+        <td><strong>Portée et durée :</strong> 15 m / Instantané.</td>
+    </tr>
+</table>
+
+<table id="sort_arc_de_foudre">
+    <tr>
+        <td><h4>Arc de foudre</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Frappe une cible avec <strong>1d8</strong> de dégâts de foudre ; si la cible est touchée, un arc secondaire peut infliger <strong>1d4</strong> de dégâts de foudre à une seconde cible proche.</td>
+    </tr>
+    <tr>
+        <td><strong>Portée et durée :</strong> 18 m / Instantané.</td>
+    </tr>
+</table>
+</div>
+</body>
+</html>

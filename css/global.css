@@ -1,0 +1,70 @@
+/* par balises */
+body {
+    margin: 0;
+    background-color: transparent;
+    padding: 1em;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: -16px;
+    background: url("../img/guerrier_clasique.jpg") center / cover no-repeat;
+    filter: blur(8px);
+    z-index: -1;
+    pointer-events: none;
+}
+
+h2 {
+    color: red;
+    text-decoration: underline;
+}
+
+h3 {
+    font-size: 1.1rem;
+    color: rgb(123, 1, 1);
+}
+
+h4 {
+    color: rgb(91, 0, 0);
+}
+
+a {
+    color: black;
+    text-decoration: underline;
+    position: relative;
+    z-index: 1;
+}
+
+a:hover {
+    color: #001f99;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/*par id*/
+.discord {
+    border-radius: 16px; /* Ajuste la valeur selon l'arrondi souhaité (ex: 50% pour un cercle) */
+}
+
+#map {
+    position: fixed !important;
+    top: 1em !important;
+    right: 1em !important;
+    width: auto !important;
+    height: calc(100vh - 2em) !important;
+    max-width: calc(100vw - 260px) !important;
+    object-fit: contain !important;
+    z-index: 10 !important;
+}
+
+@media (max-width: 768px) {
+    #map {
+        position: static !important;
+        width: 100% !important;
+        height: auto !important;
+        max-width: 100% !important;
+        max-height: 70vh !important;
+    }
+}

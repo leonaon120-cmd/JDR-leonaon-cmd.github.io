@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<title>JDR : Nécromancien</title>
+<link rel="stylesheet" href="../../../../css/global.css" />
+<link rel="stylesheet" href="../../../../css/table.css" />
+</head>
+<body>
+<div class="bg-image"></div>
+<div class="content">
+<h1><a href="../choix_mage.html">Nécromancien</a></h1>
+<p>Explorateur des frontières entre la vie et la mort, le nécromancien manipule l'énergie vitale, les ombres et les forces nécrotiques. Qu'il affaiblisse ses ennemis par la maladie et la peur ou qu'il draine l'essence vitale pour se renforcer, il impose sa volonté sur le cycle des âmes.</p>
+
+<h3>Statistiques</h3>
+<table>
+    <tr>
+        <td><strong>Force :</strong></td>
+        <td>8</td>
+    </tr>
+    <tr>
+        <td><strong>Dextérité :</strong></td>
+        <td>14</td>
+    </tr>
+    <tr>
+        <td><strong>Constitution :</strong></td>
+        <td>10 + 0,5 / niveau</td>
+    </tr>
+    <tr>
+        <td><strong>Intelligence :</strong></td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td><strong>Sagesse :</strong></td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td><strong>Charisme :</strong></td>
+        <td>12</td>
+    </tr>
+    <tr>
+        <td><strong>Mana :</strong></td>
+        <td>12 + 3 / niveau</td>
+    </tr>
+</table>
+
+<h3>Points de vie</h3>
+<table>
+    <tr>
+        <td><strong>Dés de vie :</strong> 1d6 par niveau de nécromancien</td>
+    </tr>
+    <tr>
+        <td><strong>Points de vie au niveau 1 :</strong> 6 + votre modificateur de Constitution</td>
+    </tr>
+    <tr>
+        <td><strong>Points de vie aux niveaux supérieurs :</strong> 1d6 + votre modificateur de Constitution par niveau de nécromancien après le premier niveau</td>
+    </tr>
+</table>
+
+<h3>Points de magie</h3>
+<table>
+    <tr>
+        <td><strong>Points de magie de base :</strong> 12 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Gain par niveau :</strong> +3 points de magie par niveau de nécromancien</td>
+    </tr>
+</table>
+
+<h3>Maîtrises</h3>
+<table>
+    <tr>
+        <td><strong>Armures :</strong> Aucune</td>
+    </tr>
+    <tr>
+        <td><strong>Armes :</strong> Dagues, dards, frondes, bâtons, faux ou faux-bâtons</td>
+    </tr>
+    <tr>
+        <td><strong>Outils :</strong> Matériel d'embaumement ou d'alchimie</td>
+    </tr>
+</table>
+
+<h3>Équipement</h3>
+<table>
+    <tr>
+        <td>Vous pouvez choisir l’une des options pour chacune des lignes de la liste ci-dessous. Cet équipement s’ajoute à celui que vous avez au départ :</td>
+    </tr>
+    <tr>
+        <td>
+            <ol>
+                <li>Un bâton noueux ou une dague rituelle</li>
+                <li>Une sacoche à composants ou un focalisateur nécrotique (crâne gravé ou gemme sombre)</li>
+                <li>Un paquetage d'érudit ou un grimoire funéraire</li>
+            </ol>
+        </td>
+    </tr>
+</table>
+
+<h2>Capacités de classe</h2>
+<h3>Voie nécrotique</h3>
+<table>
+    <tr>
+        <td><strong>Effet :</strong> Vous choisissez une orientation (Drain vital, Malédictions et fléaux, ou Serviteurs d'outre-tombe) qui façonne votre maîtrise des forces funèbres.</td>
+    </tr>
+</table>
+
+<table id="capacite_de_classe_moisson_d_ame">
+    <tr>
+        <td><h4>Moisson d'âme</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Déclencheur :</strong> Une créature tombe à 0 point de vie à proximité de vous ou sous l'effet de l'un de vos sorts.</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Vous absorbez un fragment d'énergie vitale résiduelle pour récupérer un peu de vitalité ou renforcer votre prochaine incantation.</td>
+    </tr>
+</table>
+
+<table id="capacite_de_classe_linceul_d_ombre">
+    <tr>
+        <td><h4>Linceul d'ombre</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Déclencheur :</strong> Vous subissez des dégâts nécrotiques ou psychiques, ou vous canalisez l'énergie des morts.</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Vous tissez un voile d'énergie spectrale qui amortit certains coups et intimide les assaillants proches.</td>
+    </tr>
+</table>
+
+<h3>Sorts</h3>
+<p><strong>À chaque niveau ajouté à un sort, ce dernier coûtera 1 point de mana supplémentaire, mais infligera plus de dégâts ou offrira un bonus plus long.</strong></p>
+<p>Vous commencez avec les sorts suivants :</p>
+
+<h4>Sorts passifs</h4>
+<table id="sort_necromancien_manteau_d_os">
+    <tr>
+        <td><h4>Manteau d'os (Défense +)</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Fait tournoyer des fragments d'os et d'énergie spectrale autour de la cible, augmentant sa Défense / Classe d'armure de <strong>+2</strong> ou réduisant les dégâts physiques subis de <strong>2 points</strong> par coup.</td>
+    </tr>
+    <tr>
+        <td><strong>Durée :</strong> 3 à 5 tours.</td>
+    </tr>
+</table>
+
+<table id="sort_necromancien_carapace_de_chair">
+    <tr>
+        <td><h4>Carapace de chair (Augmentation de la vie)</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Renforce la résilience de la cible d'un bouclier d'énergie vitale qui confère des points de vie maximum temporaires (<strong>+1d6 + modificateur d'Intelligence</strong>), absorbés en premier lors des dégâts.</td>
+    </tr>
+    <tr>
+        <td><strong>Durée :</strong> Jusqu'à la fin du combat ou de quelques heures.</td>
+    </tr>
+</table>
+
+<table id="sort_necromancien_lame_funebre">
+    <tr>
+        <td><h4>Lame funèbre (Bonus attaque élémentaire)</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Imprègne les attaques de la cible d'énergie nécrotique ou de froid, ajoutant <strong>+1d4</strong> de dégâts nécrotiques ou de froid supplémentaires à chaque attaque réussie.</td>
+    </tr>
+    <tr>
+        <td><strong>Durée :</strong> 3 tours ou les 3 prochaines attaques.</td>
+    </tr>
+</table>
+
+<table id="sort_necromancien_voile_spectral">
+    <tr>
+        <td><h4>Voile spectral (Bonus esquive)</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Rend les contours de la cible brumeux et insaisissables, accordant <strong>+2</strong> ou <strong>+3</strong> aux jets d'esquive et de mobilité.</td>
+    </tr>
+    <tr>
+        <td><strong>Durée :</strong> 2 à 4 tours.</td>
+    </tr>
+</table>
+
+<h4>Sorts agressifs</h4>
+<table id="sort_necromancien_drain_de_vie">
+    <tr>
+        <td><h4>Drain de vie</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Arrache l'énergie vitale d'une cible à distance : inflige <strong>1d6 + modificateur d'Intelligence</strong> de dégâts nécrotiques et confère au lanceur un léger gain de vitalité temporaire (<strong>1d4 PV</strong>).</td>
+    </tr>
+    <tr>
+        <td><strong>Portée et durée :</strong> 15 m / Instantané.</td>
+    </tr>
+</table>
+
+<table id="sort_necromancien_trait_de_putrefaction">
+    <tr>
+        <td><h4>Trait de putréfaction</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Projette une salve d'énergie nécrotique et de toxines qui inflige <strong>1d8</strong> de dégâts nécrotiques ou de poison et réduit la vitesse de déplacement de la cible de moitié jusqu'à la fin de son prochain tour.</td>
+    </tr>
+    <tr>
+        <td><strong>Portée et durée :</strong> 18 m / Jusqu'à la fin du prochain tour de la cible.</td>
+    </tr>
+</table>
+
+<table id="sort_necromancien_malediction_d_effroi">
+    <tr>
+        <td><h4>Malédiction d'effroi</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Hante l'esprit d'un ennemi de visions funèbres : inflige <strong>1d6</strong> de dégâts psychiques ou nécrotiques et impose <strong>-1</strong> à son prochain jet d'attaque ou de sauvegarde.</td>
+    </tr>
+    <tr>
+        <td><strong>Portée et durée :</strong> 15 m / Jusqu'à la fin de son prochain tour.</td>
+    </tr>
+</table>
+
+<table id="sort_necromancien_explosion_d_os">
+    <tr>
+        <td><h4>Explosion d'os</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Fait éclater des éclats d'os chargés d'énergie noire : inflige <strong>1d6 + modificateur d'Intelligence</strong> de dégâts perforants ou nécrotiques et repousse les ennemis proches de <strong>3 m</strong>.</td>
+    </tr>
+    <tr>
+        <td><strong>Portée et durée :</strong> 9 m / Instantané.</td>
+    </tr>
+</table>
+</div>
+</body>
+</html>

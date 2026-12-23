@@ -1,0 +1,35 @@
+.contenu-persos-legers {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.liste-persos-legers {
+  flex: 0 0 260px;
+}
+
+.description-parchemin {
+  flex: 0 1 65%;
+  margin-left: auto;
+  background-image: url("../img/parchemin.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 24px;
+  border-radius: 6px;
+  color: #1f140a;
+}
+
+@media (max-width: 768px) {
+  .contenu-persos-legers {
+    flex-direction: column;
+  }
+
+  .liste-persos-legers,
+  .description-parchemin {
+    flex: auto;
+    width: 100%;
+    margin-left: 0;
+  }
+}

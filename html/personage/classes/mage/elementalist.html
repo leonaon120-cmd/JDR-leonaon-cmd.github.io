@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<title>JDR : Élémentaliste</title>
+<link rel="stylesheet" href="../../../../css/global.css" />
+<link rel="stylesheet" href="../../../../css/table.css" />
+</head>
+<body>
+<div class="bg-image"></div>
+<div class="content">
+<h1><a href="../choix_mage.html">Élémentaliste</a></h1>
+<p>Spécialiste de la magie primordiale, l'élémentaliste canalise les flux purs du feu, de la glace, de la foudre et de la terre. Ses incantations transforment le champ de bataille en un véritable cataclysme naturel, balayant ses adversaires sous des vagues d'énergie déchaînée.</p>
+
+<h3>Statistiques</h3>
+<table>
+    <tr>
+        <td><strong>Force :</strong></td>
+        <td>8</td>
+    </tr>
+    <tr>
+        <td><strong>Dextérité :</strong></td>
+        <td>14</td>
+    </tr>
+    <tr>
+        <td><strong>Constitution :</strong></td>
+        <td>10 + 0,5 / niveau</td>
+    </tr>
+    <tr>
+        <td><strong>Intelligence :</strong></td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td><strong>Sagesse :</strong></td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td><strong>Charisme :</strong></td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td><strong>Mana :</strong></td>
+        <td>12 + 3 / niveau</td>
+    </tr>
+</table>
+
+<h3>Points de vie</h3>
+<table>
+    <tr>
+        <td><strong>Dés de vie :</strong> 1d6 par niveau d'élémentaliste</td>
+    </tr>
+    <tr>
+        <td><strong>Points de vie au niveau 1 :</strong> 6 + votre modificateur de Constitution</td>
+    </tr>
+    <tr>
+        <td><strong>Points de vie aux niveaux supérieurs :</strong> 1d6 + votre modificateur de Constitution par niveau d'élémentaliste après le premier niveau</td>
+    </tr>
+</table>
+
+<h3>Points de magie</h3>
+<table>
+    <tr>
+        <td><strong>Points de magie de base :</strong> 12 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Gain par niveau :</strong> +3 points de magie par niveau d'élémentaliste</td>
+    </tr>
+</table>
+
+<h3>Maîtrises</h3>
+<table>
+    <tr>
+        <td><strong>Armures :</strong> Aucune</td>
+    </tr>
+    <tr>
+        <td><strong>Armes :</strong> Dagues, dards, bâtons, frondes</td>
+    </tr>
+    <tr>
+        <td><strong>Outils :</strong> Cristaux de résonance ou ustensiles d'alchimiste</td>
+    </tr>
+</table>
+
+<h3>Équipement</h3>
+<table>
+    <tr>
+        <td>Vous pouvez choisir l’une des options pour chacune des lignes de la liste ci-dessous. Cet équipement s’ajoute à celui que vous avez au départ :</td>
+    </tr>
+    <tr>
+        <td>
+            <ol>
+                <li>Un bâton renforcé ou une dague rituelle</li>
+                <li>Une sacoche à composants ou un focalisateur élémentaire (gemme brute)</li>
+                <li>Un paquetage de voyageur ou une robe de disciple des éléments</li>
+            </ol>
+        </td>
+    </tr>
+</table>
+
+<h2>Capacités de classe</h2>
+<h3>Maîtrise des éléments</h3>
+<table>
+    <tr>
+        <td><strong>Effet :</strong> Vous vous affinez à un élément particulier (Feu, Eau, Terre ou Air), modifiant les dégâts et les effets secondaires de vos sorts.</td>
+    </tr>
+</table>
+
+<table id="capacite_de_classe_canalisation_elementaire">
+    <tr>
+        <td><h4>Canalisation élémentaire</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Déclencheur :</strong> Vous lancez un sort infligeant des dégâts de type élémentaire.</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Vous pouvez modifier à la volée le type de dégâts ou accroître la zone d'effet en surchargeant l'énergie canalisée.</td>
+    </tr>
+</table>
+
+<table id="capacite_de_classe_bouclier_prismatique">
+    <tr>
+        <td><h4>Bouclier prismatique</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Déclencheur :</strong> Vous êtes ciblé par une attaque ou un sort ennemi.</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Vous érigez une barrière de forces élémentaires pour réduire les dégâts subis et renvoyer une partie de l'impact à l'assaillant.</td>
+    </tr>
+</table>
+
+<h3>Sorts</h3>
+<p><strong>À chaque niveau ajouté à un sort, ce dernier coûtera 1 point de mana supplémentaire, mais infligera plus de dégâts ou offrira un bonus plus long.</strong></p>
+<p>Vous commencez avec les sorts suivants :</p>
+
+<h4>Sorts passifs</h4>
+<table id="sort_elementaliste_aura_de_feu">
+    <tr>
+        <td><h4>Aura de feu (Attaque + / Élémentaire)</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Imprègne les attaques de la cible d'un élément choisi (feu, foudre, glace, air ou terre) et ajoute <strong>+1d4</strong> de dégâts élémentaires à chaque attaque réussie.</td>
+    </tr>
+    <tr>
+        <td><strong>Durée :</strong> 3 tours ou les 3 prochaines attaques.</td>
+    </tr>
+</table>
+
+<table id="sort_elementaliste_aura_magnetique">
+    <tr>
+        <td><h4>Aura magnétique (Défense + / Terre)</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Renforce la protection de la cible d'une enveloppe de pierre et d'énergie : augmente sa Défense / Classe d'armure de <strong>+2</strong> ou réduit les dégâts physiques subis de <strong>2 points</strong> par coup.</td>
+    </tr>
+    <tr>
+        <td><strong>Durée :</strong> 3 à 5 tours.</td>
+    </tr>
+</table>
+
+<table id="sort_elementaliste_aura_de_givre">
+    <tr>
+        <td><h4>Aura de givre (Résistance élémentaire + / Eau)</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Entoure la cible d'un flux glacé qui réduit les dégâts d'un élément choisi (feu, froid, foudre, etc.) de <strong>3 points</strong>.</td>
+    </tr>
+    <tr>
+        <td><strong>Durée :</strong> 3 à 5 tours.</td>
+    </tr>
+</table>
+
+<table id="sort_elementaliste_rapidite_de_l_air">
+    <tr>
+        <td><h4>Rapidité de l'air (Bonus esquive / Air)</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Porte la cible sur des courants d'air vifs, accordant <strong>+2</strong> ou <strong>+3</strong> aux jets d'esquive et de mobilité.</td>
+    </tr>
+    <tr>
+        <td><strong>Durée :</strong> 2 à 4 tours.</td>
+    </tr>
+</table>
+
+<h4>Sorts agressifs</h4>
+<table id="sort_elementaliste_boule_de_feu">
+    <tr>
+        <td><h4>Boule de feu (Feu)</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Projette une sphère enflammée qui explose à l'impact, infligeant <strong>1d8 + modificateur d'Intelligence</strong> de dégâts de feu à la cible et <strong>1d4</strong> aux ennemis immédiatement adjacents.</td>
+    </tr>
+    <tr>
+        <td><strong>Portée et durée :</strong> 18 m / Instantané.</td>
+    </tr>
+</table>
+
+<table id="sort_elementaliste_eclat_de_glace">
+    <tr>
+        <td><h4>Éclat de glace (Eau)</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Fait s'abattre une lance de glace sur un ennemi : inflige <strong>1d8</strong> de dégâts de froid et réduit sa vitesse de déplacement de moitié jusqu'à la fin de son prochain tour.</td>
+    </tr>
+    <tr>
+        <td><strong>Portée et durée :</strong> 18 m / Jusqu'à la fin du prochain tour de la cible.</td>
+    </tr>
+</table>
+
+<table id="sort_elementaliste_chaine_d_eclairs">
+    <tr>
+        <td><h4>Chaîne d'éclairs (Air)</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Déclenche un arc électrique qui frappe une cible pour <strong>1d8</strong> de dégâts de foudre et peut sauter sur une seconde cible proche pour <strong>1d4</strong> de dégâts de foudre.</td>
+    </tr>
+    <tr>
+        <td><strong>Portée et durée :</strong> 18 m / Instantané.</td>
+    </tr>
+</table>
+
+<table id="sort_elementaliste_jet_de_pierre">
+    <tr>
+        <td><h4>Jet de pierre (Terre)</h4></td>
+    </tr>
+    <tr>
+        <td><strong>Niveau :</strong> 1</td>
+    </tr>
+    <tr>
+        <td><strong>Coût :</strong> 2 points de magie</td>
+    </tr>
+    <tr>
+        <td><strong>Effet :</strong> Arrache un bloc de roche et le projette sur un adversaire : inflige <strong>1d6 + modificateur d'Intelligence</strong> de dégâts contondants et repousse la cible de <strong>3 m</strong> si elle est de taille moyenne ou inférieure.</td>
+    </tr>
+    <tr>
+        <td><strong>Portée et durée :</strong> 12 m / Instantané.</td>
+    </tr>
+</table>
+</div>
+</body>
+</html>
